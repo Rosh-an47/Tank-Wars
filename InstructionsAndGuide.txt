@@ -1,0 +1,5 @@
+<---- HOW TO PLAY TANK WARS! ----> It is a 2 player game where 2 people can play with each other through same PC.
+
+Here In this game Player 1(Tank 1) controls it's tank via ASDF keys and shoots the bullet through Left Shift Key (Red colored bullet) and Player 2(Tank 2) controls it's tank via UP DOWN LEFT RIGHT arrow keys and shoots using Right Control Key (Blue colored Bullet).
+
+Both tanks will have 100 points of health and each hit from a bullet reduces the health by 10 points, the one to survive and kill another tank wins! After winning the game Game Over Screen is Displayed and Game will restart in 10 seconds to quit the game players can close it via the close button.
